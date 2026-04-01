@@ -1,0 +1,8 @@
+.DS_Store
+.env
+.venv/
+.venv-py313/
+__pycache__/
+*.pyc
+sentiment_results.csv
+.streamlit/
